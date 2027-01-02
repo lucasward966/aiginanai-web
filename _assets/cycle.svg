@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 238"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M1 1l4 2-4 2" stroke="#ff3030" stroke-linecap="round" fill="none"/></marker></defs>
+<g stroke="#ff3030" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M75 91Q88 36 160 26"/><path d="M340 26Q414 36 426 91"/><path d="M426 149Q412 203 340 212"/><path d="M160 212Q87 202 75 149"/></g></svg>

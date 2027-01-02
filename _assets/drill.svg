@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#292a2b"/><stop offset=".18" stop-color="#f8f8f8"/><stop offset=".4" stop-color="#949697"/><stop offset=".73" stop-color="#28292b"/><stop offset=".92" stop-color="#afb1b1"/><stop offset="1" stop-color="#414142"/></linearGradient>
+<linearGradient id="dark" x2="0" y2="1"><stop stop-color="#101011"/><stop offset=".22" stop-color="#484849"/><stop offset=".48" stop-color="#252526"/><stop offset=".85" stop-color="#09090b"/><stop offset="1" stop-color="#282829"/></linearGradient>
+<linearGradient id="red" x2=".12" y2="1"><stop stop-color="#a30000"/><stop offset=".17" stop-color="#ff4738"/><stop offset=".39" stop-color="#ee170d"/><stop offset=".8" stop-color="#c00"/><stop offset="1" stop-color="#710000"/></linearGradient>
+<pattern id="rib" width="6" height="10" patternUnits="userSpaceOnUse"><path stroke="#000" stroke-width="3" d="M1 0v10"/><path stroke="#fff" d="M4 0v10"/></pattern>
+<pattern id="grip" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#888"/></pattern>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path stroke="#c7c7c7" fill="none" d="M32 0H0V32"/></pattern>
+<filter id="shadow" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="10" dy="15" stdDeviation="10" flood-opacity=".28"/></filter>
+<g id="bolt"><circle r="6" fill="#710000"/><circle r="4" fill="url(#steel)"/><path d="M-3 0H3M0-3v6" stroke="#111" stroke-width="2"/></g>
+</defs>
+<rect width="800" height="450" fill="#efefee"/><rect width="800" height="450" fill="url(#grid)" opacity=".6"/>
+<path d="M670 0H800V450H475Z" fill="#e70000"/><path d="M658 0 463 450" stroke="#e70000" stroke-width="4"/>
+<g fill="none" stroke="#222" stroke-width="2"><path d="M22 44V22h22m712 0h22v22M22 406v22h22m712 0h22v-22"/></g>
+<g transform="translate(-12 -9) rotate(-12 400 225)" filter="url(#shadow)">
+<path d="M440 147q0 54-22 60l3 27h48V147" fill="url(#dark)"/>
+<path d="M432 175q46 9 39 61l-7 75-39 24 9 23 160 7 3-32q-47-10-47-49l-2-53q-1-27 56-46V134z" fill="url(#red)" stroke="#860000" stroke-width="3"/>
+<path id="handle" d="M476 186q22 26 3 133l25 16h66q-39-29-33-113l23-31z" fill="url(#dark)"/>
+<use href="#handle" fill="url(#grip)" style="opacity:.16"/>
+<path d="M490 225l40 9m-41 5 41 9m-42 6 42 9m-44 6 45 9m-46 6 48 10m-49 5 53 11" stroke="#090909" stroke-width="5"/>
+<path d="M416 340h181l14 18v48l-15 12H391l-12-11v-49z" fill="url(#dark)" stroke="#151515" stroke-width="4"/>
+<path d="M380 371h229m-229 31h227" stroke="#444" stroke-width="3"/>
+<path d="M389 354h51v26h-51z" fill="url(#red)"/><path d="M395 360h39m-39 6h39m-39 6h39" stroke="#760000" stroke-width="3"/>
+<path d="M463 360h121l-12 37H451z" fill="#141414" stroke="#555"/>
+<text x="468" y="387" fill="white" font-family="Arial,sans-serif" font-weight="900" font-style="italic" font-size="26">18V<tspan fill="#ff3728" font-size="18"> 5.0 Ah</tspan></text>
+<path d="M100 121l16-6h141v14H116z" fill="url(#steel)"/>
+<path d="M194 110h46v25h-46zm36-12h57v48h-57z" fill="url(#steel)"/>
+<path d="M245 94l51-15h54v87h-54l-51-15z" fill="url(#dark)"/>
+<path d="M250 96l46-14h44v81h-44l-46-14z" fill="url(#rib)" opacity=".65"/>
+<path d="M343 71h83v104h-83z" fill="url(#steel)"/><rect x="352" y="67" width="56" height="111" rx="5" fill="url(#dark)"/>
+<path d="M358 70h15v104h-15z" fill="url(#rib)"/>
+<text transform="translate(384 169) rotate(-90)" font-family="Arial" font-weight="bold" font-size="16" fill="white">13 · 15 · 17</text>
+<rect x="474" y="47" width="70" height="21" rx="6" fill="url(#dark)"/>
+<path d="M413 70l33-11h163l41 18v89l-39 23H451l-38-16z" fill="url(#red)" stroke="#910000" stroke-width="3"/>
+<path d="M610 60l42 15q18 48 0 93l-43 22-10-16 20-20V91l-19-14zM427 70l20-8h91l-15 16h-97zm5 96h81l14 21h-77z" fill="url(#dark)"/>
+<path d="M447 93h155l-16 59H432z" fill="#151516" stroke="#850000" stroke-width="5"/>
+<text x="456" y="133" font-family="Arial,sans-serif" font-weight="1000" font-size="30" fill="white" font-style="italic">AIGINAN</text>
+<path d="M627 93h23m-23 11h25m-25 11h25m-25 11h25m-25 11h25m-25 11h23" stroke="#080808" stroke-width="6"/>
+<use href="#bolt" x="431" y="84"/><use href="#bolt" x="587" y="76"/><use href="#bolt" x="589" y="166"/><use href="#bolt" x="470" y="326"/>
+<rect x="453" y="180" width="43" height="18" rx="6" fill="url(#dark)"/>
+</g>
+<g font-family="monospace" font-size="16" font-weight="bold"><path d="M50 54h12v12H50z" fill="#e70000"/><text x="73" y="66">AIGINAN / TOOL LAB</text><text x="744" y="403" fill="white" text-anchor="end">FIG. 01</text></g>
+<g stroke="#e70000" stroke-width="2" fill="none"><path d="M279 181l-54 109H50"/><circle cx="279" cy="181" r="5" fill="#e70000"/></g>
+<g font-family="Arial,sans-serif" font-weight="1000" font-size="42" letter-spacing="-2"><text x="48" y="338">CORDLESS</text><text x="48" y="381">DRILL TEST</text></g>
+</svg>
